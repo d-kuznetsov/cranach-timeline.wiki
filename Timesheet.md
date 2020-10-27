@@ -1,5 +1,3 @@
-# Timesheet
-
   <table>
     <tr>
       <th></th>
